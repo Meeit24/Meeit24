@@ -1,4 +1,4 @@
-# 👋 Hi, I'm **Meetkumar Prajapati**
+# 👋 Hi, I'm **Meeit Prajapati**
 
 💻 **Operations Analyst | Business Analyst | BI & Data Analytics Specialist**  
 📍 Based in Houston, TX  
